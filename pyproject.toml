@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "checksum-charlie"
+version = "2.0.0"
+description = "A tamper-evident file integrity monitor with a signed ledger and a hash-chained audit log"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+checksum-charlie = "checksum_charlie.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["checksum_charlie*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

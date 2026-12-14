@@ -1,0 +1,10 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+# never commit your ledger, key or logs
+ledger.json*
+ledger.key
+audit.jsonl
+*.lock
